@@ -1,0 +1,9 @@
+# File: nixpacks.toml
+[phases.setup]
+aptPkgs = [
+    "libfontconfig1",
+    "libfreetype6",
+    "libx11-6",
+    "libxext6",
+    "libxrender1"
+]
